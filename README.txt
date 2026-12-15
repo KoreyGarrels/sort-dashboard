@@ -1,0 +1,2 @@
+IPHONE OFFLINE INSTALLATION
+Upload the contents of this folder to an approved HTTPS static hosting service. Open the resulting index.html URL in Safari on iPhone. Share > Add to Home Screen. Launch from home screen while online, wait for Offline cache ready, then test in airplane mode. No server-side data storage is implemented. Back up shift history regularly. Use only if employer permits. Hosting and iPhone testing have not been performed. Existing V1 data does not automatically migrate from a local file; use JSON backup/restore.
